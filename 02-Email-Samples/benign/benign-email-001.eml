@@ -1,0 +1,26 @@
+Message-ID: <3FgpDYlpjB6FttyqVd6DJC@mailpit>
+Return-Path: <security@example.test>
+Received: from Pramukhs-MacBook-Air.local (localhost [127.0.0.1])
+        by Pramukhs-MacBook-Air.local (Mailpit) with SMTP
+        for <analyst@example.test>; Thu, 26 Nov 2026 14:43:58 +0530 (IST)
+From: security@example.test
+To: analyst@example.test
+Subject: Test Email - SOC Investigation Lab
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+
+Hello SOC Analyst,
+
+This is a simulated email for our Email Threat Detection Lab.
+
+Purpose:
+- Test local email delivery.
+- Practice email analysis.
+- Understand email headers.
+
+This is a harmless training email.
+
+Regards,
+SOC Training Lab

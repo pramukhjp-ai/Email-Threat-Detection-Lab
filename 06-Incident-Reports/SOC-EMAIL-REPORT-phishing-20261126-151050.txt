@@ -1,0 +1,55 @@
+========================================
+       SOC EMAIL INVESTIGATION REPORT
+========================================
+
+1. INVESTIGATION DETAILS
+Investigation Type: Email Threat Analysis
+Date: 2026-11-26 15:10:50
+Email Sample: ../02-Email-Samples/phishing/phishing-email-001.eml
+
+2. EMAIL DETAILS
+Sender Display Name: Not provided
+Sender Email: it-support@example.test
+Sender Domain: example.test
+Recipient: analyst@example.test
+Subject: URGENT: Your Account Will Be Suspended!
+
+3. EMAIL AUTHENTICATION OBSERVATIONS
+Authentication-Results: Not present
+Received-SPF: Not present
+DKIM-Signature: Not present
+Note: Missing authentication headers do not mean authentication failed.
+DMARC results may be included in Authentication-Results if available.
+
+4. SUSPICIOUS KEYWORD ANALYSIS
+Suspicious keyword: urgent
+Suspicious keyword: suspended
+Suspicious keyword: unusual activity
+
+5. URL INVESTIGATION
+
+URL: http://login.example.test/verify
+Domain: login.example.test
+Protocol: http
+IP-based URL: No
+Known URL shortener: No
+Suspicious URL keywords: login, verify
+
+6. INITIAL ASSESSMENT
+Suspicious indicators detected
+
+7. RECOMMENDED SOC ACTIONS
+- Investigate the sender and email context.
+- Review the extracted URLs using approved security tools.
+- Do not click suspicious links or open unexpected attachments.
+- Escalate according to the organisation's incident response process.
+
+8. ANALYSIS LIMITATIONS
+- This script uses basic keyword and URL heuristics.
+- It does not validate SPF, DKIM or DMARC.
+- It does not prove whether a URL or sender is malicious.
+- Findings require further investigation.
+
+========================================
+          END OF INVESTIGATION
+========================================

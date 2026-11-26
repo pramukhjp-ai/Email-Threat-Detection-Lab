@@ -1,0 +1,24 @@
+Message-ID: <0ZzDt5kKYuAbvGOozM7RbJ@mailpit>
+Return-Path: <it-support@example.test>
+Received: from Pramukhs-MacBook-Air.local (localhost [127.0.0.1])
+        by Pramukhs-MacBook-Air.local (Mailpit) with SMTP
+        for <analyst@example.test>; Thu, 26 Nov 2026 04:23:31 +0530 (IST)
+From: it-support@example.test
+To: analyst@example.test
+Subject: URGENT: Your Account Will Be Suspended!
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+
+Hello User,
+
+We detected unusual activity on your account.
+
+Your account access will be suspended today.
+
+Please review your account using this training link:
+http://login.example.test/verify
+
+Regards,
+IT Support Team

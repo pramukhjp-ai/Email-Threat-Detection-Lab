@@ -1,0 +1,6 @@
+Indicator,IOC Type,Source,Observation,Investigation Status
+http://login.example.test/verify,URL,Email body,Extracted from email,Not validated - training sample
+example.test,Domain,Email URL or email address,Extracted from email,Not validated - training sample
+login.example.test,Domain,Email URL or email address,Extracted from email,Not validated - training sample
+analyst@example.test,Email Address,Email headers or body,Extracted from email,Not validated - training sample
+it-support@example.test,Email Address,Email headers or body,Extracted from email,Not validated - training sample
